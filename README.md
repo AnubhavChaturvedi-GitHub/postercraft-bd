@@ -1,87 +1,43 @@
-# PosterCraft: Browser-Based Poster Design and Background Removal
+<picture>
+  <source media="(min-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/readme/banner-dark.svg">
+  <source media="(min-width: 640px) and (prefers-color-scheme: light)" srcset=".github/readme/banner-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-dark-phone.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/readme/banner-light-phone.svg">
+  <img alt="PosterCraft BD: Logo on. Banner done.. Put a logo on a ready banner, move it, save the picture. All in the browser." src=".github/readme/banner-light.svg" width="100%">
+</picture>
 
-> Design marketing posters in your browser. Place logos, upscale images and remove backgrounds with one click. Built with React 19 and TypeScript, and every image is processed on your own device.
+<img alt="React 19" src=".github/readme/pill-react-19.svg" height="26"> <img alt="TypeScript" src=".github/readme/pill-typescript.svg" height="26"> <img alt="No upload" src=".github/readme/pill-no-upload.svg" height="26"> <img alt="PNG, JPEG, WebP" src=".github/readme/pill-png-jpeg-webp.svg" height="26">
 
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Privacy](https://img.shields.io/badge/Processing-On_Device-success?style=for-the-badge)](#)
+A small tool for a team that makes the same welcome banner again and again, each time with another logo.
 
-## What it does
-
-Marketing teams produce the same poster over and over with a different photo and the same branding. PosterCraft turns that into a repeatable, few-click job: drop in an image, the background comes off automatically, the logo lands in the right place, and the result exports at full resolution.
-
-Background removal runs locally in the browser through `@imgly/background-removal`, so no image is ever uploaded to a server.
-
-## Features
-
-- **One-click background removal**: AI matting running fully in the browser
-- **Logo placement**: consistent brand positioning across every poster
-- **Image upscaling**: raise resolution before export
-- **Live preview**: see the composition as you edit
-- **On-device processing**: images never leave the machine
-- **High-resolution export**: download print-ready output
-
-## Getting started
-
-### Prerequisites
-
-Node.js 18 or newer.
-
-### Installation
+## Start
 
 ```bash
 git clone https://github.com/AnubhavChaturvedi-GitHub/postercraft-bd.git
-cd postercraft-bd
-npm install
+cd postercraft-bd && npm install
 npm run dev
 ```
 
-Open the localhost URL Vite prints.
+## How it works
 
-### Build
+<picture>
+  <source media="(min-width: 640px) and (prefers-color-scheme: dark)" srcset=".github/readme/how-dark.svg">
+  <source media="(min-width: 640px) and (prefers-color-scheme: light)" srcset=".github/readme/how-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/how-dark-phone.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/readme/how-light-phone.svg">
+  <img alt="How it works: 1. Choose: One of four ready banners. 2. Add: Your logo comes to the middle, never larger than 80%. 3. Clean: If you want, a small AI model cuts out the background. 4. Save: Drag it, size it, download the picture." src=".github/readme/how-light.svg" width="100%">
+</picture>
 
-```bash
-npm run build
-npm run preview
-```
+**The interesting part:** the background remover is a real neural network, and it runs inside your browser tab. The first time it downloads the model, after that your picture is worked on by your own computer. It is not uploaded.
 
-The static bundle in `dist/` deploys to Netlify, Vercel or any static host.
+## Good to know
 
-## Usage
+- The finished picture is 1280 by 720, as large as the banners.
+- One logo at a time, and no text tool.
+- The four banners in `public/backgrounds` are made for one academy. Put your own pictures there, with the same file names.
 
-1. Upload the subject photo.
-2. Let background removal run, it happens locally and takes a few seconds on first load while the model downloads.
-3. Position the logo and adjust the layout.
-4. Upscale if you need more resolution.
-5. Export the finished poster.
+There is no licence file yet. The background remover is [@imgly/background-removal](https://github.com/imgly/background-removal-js) (AGPL 3.0): if you put this tool online for others, read its licence first.
 
-## Project structure
+---
 
-```
-src/components/   UI components
-src/utils/        image processing helpers
-src/types.ts      shared TypeScript types
-src/App.tsx       application shell
-```
-
-## Tech stack
-
-React 19, TypeScript, Vite, `@imgly/background-removal`, Canvas API.
-
-## Contributing
-
-Issues and pull requests are welcome.
-
-## License
-
-See the repository license file.
-
-## Author
-
-**Anubhav Chaturvedi**, founder of [NetHyTech](https://www.youtube.com/@NetHyTech), a developer community of 30,000+ members.
-
-[![YouTube](https://img.shields.io/badge/YouTube-NetHyTech-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@NetHyTech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anubhav-chaturvedi-/)
-
-If this project saved you time, a star on the repo helps other people find it.
+<sub>The disc on top is a row of still drawings and one line of CSS. <a href="https://github.com/AnubhavChaturvedi-GitHub">See how it moves</a>. Made by Anubhav Chaturvedi in Bengaluru, India · <a href="https://www.youtube.com/@NetHyTech">YouTube</a> · <a href="https://www.linkedin.com/in/anubhav-chaturvedi-/">LinkedIn</a></sub>
